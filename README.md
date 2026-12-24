@@ -1,13 +1,10 @@
 <h2 align="center">Hey there! I'm Javier Boudere Llorente <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h2>
 
-<br>
-
 ![Profile Views](https://komarev.com/ghpvc/?username=Javiboude&color=blue&style=flat-square)
 
 ## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="40px"></picture> About Me
 
 - 📍 **Location:** Madrid
-- 🎓 **Currently studying:** Higher Degree in Multiplatform Apps Development at **U-tad University**
 - ✉️ **Contact:** [javierbouderellorenteper@gmail.com](mailto:javierbouderellorenteper@gmail.com)
 
 ## 🙋 Let's Connect
