@@ -1,9 +1,5 @@
 <h2 align="center">Hey there! I'm Javier Boudere Llorente <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h2>
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/900f6bfe-21c2-4e54-bf5e-de4e24baeb72" width=3000">
-</div>
-
 <br>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Javiboude&color=blue&style=flat-square)
